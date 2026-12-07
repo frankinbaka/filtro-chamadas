@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/icone.png" width="160" alt="Ícone do Filtro de Chamadas"></p>
+
 # Filtro de Chamadas
 
 App Android que recusa automaticamente ligações de DDDs fora da sua região.
